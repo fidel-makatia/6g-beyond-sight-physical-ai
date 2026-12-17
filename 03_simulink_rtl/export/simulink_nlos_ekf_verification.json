@@ -1,0 +1,16 @@
+{
+  "simulink_model": "nlos_ekf_ttc_core.slx",
+  "top_rtl_module": "NLOS_EKF_TTC_DUT",
+  "generated_verilog_files": 2,
+  "pipeline_latency_cycles": 3,
+  "initiation_interval_clocks": 1,
+  "algorithmic_16x16_multipliers": 6,
+  "hardware_dividers": 0,
+  "encounters_per_dma_frame": 32,
+  "steps_per_encounter": 32,
+  "total_beats_verified": 1024,
+  "total_int16_words_verified": 8192,
+  "bit_exact_mismatches_vs_python": 0,
+  "max_abs_lsb_diff": 0,
+  "simulink_output_crc32_hex": "0xF8775474"
+}

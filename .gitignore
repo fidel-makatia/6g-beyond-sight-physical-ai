@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Ansys HFSS heavy temp solver directories
+*.aedt
+*.aedt.lock
+*.aedb/
+
+# MATLAB / Simulink heavy caches & generated models (keep build_*.m, nlos_ekf_ttc_core.slx, export/*.json, and hdlsrc/**/*.v!)
+*.slxc
+*.autosave
+slprj/
+03_simulink_rtl/hdlsrc/**/gm_*.slx
+03_simulink_rtl/hdlsrc/**/html/
+03_simulink_rtl/hdlsrc/**/_htmllib/
+03_simulink_rtl/hdlsrc/**/hcv
+03_simulink_rtl/hdlsrc/**/*.html
+03_simulink_rtl/hdlsrc/**/*.mat
+
+# Vivado heavy binaries & logs (keep *.tcl, rtl/*.v, tb/*.sv, constraints/*.xdc, and export/*.rpt/*.json/*.log/*.csv!)
+*.jou
+*.str
+.Xil/
+04_fpga_hil/export/*.bit
+04_fpga_hil/export/*.xsa
+
+# Blender raw PNG frame dumps (keep docs/video/*.mp4 & *.gif!)
+*.blend
+*.blend1
+raw_frames/
+hud_frames/
+diag_stills/

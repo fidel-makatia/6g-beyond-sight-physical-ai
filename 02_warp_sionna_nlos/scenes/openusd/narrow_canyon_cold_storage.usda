@@ -1,0 +1,43 @@
+#usda 1.0
+(
+    defaultPrim = "Warehouse_narrow_canyon_cold_storage"
+    metersPerUnit = 1.0
+    upAxis = "Z"
+    doc = "6G Beyond Sight (12.0 GHz NLOS Blind-Corner Robotics) Isaac-Sim-Compatible OpenUSD Stage"
+)
+
+def Xform "Warehouse_narrow_canyon_cold_storage"
+{
+    def Cube "FloorSlab"
+    {
+        double size = 1.0
+        color3f[] primvars:displayColor = [(0.14, 0.15, 0.17)]
+        double3 xformOp:translate = (0.0, 0.0, -0.15)
+        float3 xformOp:scale = (36.0, 36.0, 0.30)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "ColdVaultSW"
+    {
+        double size = 1.0
+        color3f[] primvars:displayColor = [(0.42, 0.48, 0.56)]
+        double3 xformOp:translate = (-4.9500, -4.9500, 2.2000)
+        float3 xformOp:scale = (7.0000, 7.0000, 4.4000)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "ColdEastClad"
+    {
+        double size = 1.0
+        color3f[] primvars:displayColor = [(0.42, 0.48, 0.56)]
+        double3 xformOp:translate = (1.7000, -1.5000, 2.2000)
+        float3 xformOp:scale = (0.5000, 15.0000, 4.4000)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "ColdNorthClad"
+    {
+        double size = 1.0
+        color3f[] primvars:displayColor = [(0.42, 0.48, 0.56)]
+        double3 xformOp:translate = (-1.5000, 1.7000, 2.2000)
+        float3 xformOp:scale = (15.0000, 0.5000, 4.4000)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}

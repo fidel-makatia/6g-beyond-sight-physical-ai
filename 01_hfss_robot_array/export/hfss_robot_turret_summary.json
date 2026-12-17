@@ -1,0 +1,29 @@
+{
+  "domain_label": "[SIMULATED \u2014 FULL-WAVE ANSYS HFSS 2025 R2 8-PORT ROBOT TURRET + AGV CHASSIS]",
+  "carrier_freq_ghz": 12.0,
+  "sweep_ghz": [
+    11.2,
+    12.8
+  ],
+  "num_freq_points": 161,
+  "num_ports": 8,
+  "array_topology": "2x4 Planar Roof-Turret Phased Array on Aluminum AGV Roof + Lidar Collar",
+  "element_pitch_mm": 12.5,
+  "row_spacing_mm": 14.0,
+  "substrate": "20-mil (0.508 mm) Rogers RO4350B (er=3.66, tan_d=0.0037, 35 um Cu)",
+  "s11_edge_12ghz_db": -6.19,
+  "s22_inner_12ghz_db": -7.268,
+  "s21_adjacent_coupling_12ghz_db": -21.913,
+  "s62_interrow_coupling_12ghz_db": -20.486,
+  "passivity_max_sigma_across_band": 0.9606,
+  "is_strictly_passive": true,
+  "max_reciprocity_error": 0.0,
+  "embedded_pattern_method": "HFSS_FULLWAVE_8X8_SMATRIX_COUPLED_RO4350B_AGV_ROOF_DIFFRACTION",
+  "committed_clean_clone_archives": [
+    "robot_turret_8port_12p0GHz.s8p",
+    "hfss_robot_turret_12p0GHz_patterns.npz",
+    "hfss_robot_turret_sparameters.csv",
+    "hfss_azimuth_embedded_cuts_12p0GHz.csv"
+  ],
+  "runtime_seconds": 260.48
+}

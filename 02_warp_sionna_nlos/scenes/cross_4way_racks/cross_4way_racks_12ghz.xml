@@ -1,0 +1,34 @@
+<scene version="2.1.0">
+    <bsdf type="itu-radio-material" id="mat-concrete">
+        <string name="type" value="concrete"/>
+        <float name="thickness" value="0.35"/>
+    </bsdf>
+    <bsdf type="itu-radio-material" id="mat-metal">
+        <string name="type" value="metal"/>
+        <float name="thickness" value="0.05"/>
+    </bsdf>
+    <shape type="ply" id="floor">
+        <string name="filename" value="meshes/floor.ply"/>
+        <ref id="mat-concrete" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="RackSW">
+        <string name="filename" value="meshes/RackSW.ply"/>
+        <ref id="mat-metal" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="RackNW">
+        <string name="filename" value="meshes/RackNW.ply"/>
+        <ref id="mat-metal" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="RackSE">
+        <string name="filename" value="meshes/RackSE.ply"/>
+        <ref id="mat-metal" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="RackNE">
+        <string name="filename" value="meshes/RackNE.ply"/>
+        <ref id="mat-metal" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="SafetyEndCapMirror">
+        <string name="filename" value="meshes/SafetyEndCapMirror.ply"/>
+        <ref id="mat-metal" name="bsdf"/>
+    </shape>
+</scene>

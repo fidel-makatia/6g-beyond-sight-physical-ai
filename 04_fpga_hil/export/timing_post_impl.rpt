@@ -1,0 +1,409 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date              : Thu Dec 17 14:06:13 2026
+| Host              : Makatia running 64-bit major release  (build 9200)
+| Command           : report_timing_summary -file C:/Users/fidel/.gemini/antigravity/scratch/6g-beyond-sight-physical-ai/04_fpga_hil/export/timing_post_impl.rpt
+| Design            : sys_wrapper
+| Device            : xczu3eg-sfvc784
+| Speed File        : -2  PRODUCTION 1.31 12-08-2025
+| Design State      : Routed
+| Temperature Grade : E
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (0)
+6. checking no_output_delay (4)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (0)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (4)
+-------------------------------
+ There are 0 ports with no output delay specified.
+
+ There are 4 ports with no output delay but user has a false path constraint (MEDIUM)
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      0.507        0.000                      0                30087        0.010        0.000                      0                30087        1.833        0.000                       0                  9614  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock     Waveform(ns)         Period(ns)      Frequency(MHz)
+-----     ------------         ----------      --------------
+clk_pl_0  {0.000 3.333}        6.666           150.015         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk_pl_0            0.507        0.000                      0                30087        0.010        0.000                      0                30087        1.833        0.000                       0                  9614  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_pl_0
+  To Clock:  clk_pl_0
+
+Setup :            0  Failing Endpoints,  Worst Slack        0.507ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.010ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        1.833ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.507ns  (required time - arrival time)
+  Source:                 sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/vx_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@3.333ns period=6.666ns})
+  Destination:            sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@3.333ns period=6.666ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.666ns  (clk_pl_0 rise@6.666ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        5.955ns  (logic 2.721ns (45.692%)  route 3.234ns (54.308%))
+  Logic Levels:           25  (CARRY8=15 LUT2=4 LUT4=3 LUT5=3)
+  Clock Path Skew:        -0.090ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.393ns = ( 8.059 - 6.666 ) 
+    Source Clock Delay      (SCD):    1.616ns
+    Clock Pessimism Removal (CPR):    0.133ns
+  Clock Uncertainty:      0.139ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.268ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.417ns (routing 0.591ns, distribution 0.826ns)
+  Clock Net Delay (Destination): 1.233ns (routing 0.533ns, distribution 0.700ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+    PS8_X0Y0             PS8                          0.000     0.000 r  sys_i/psu/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.171     0.171    sys_i/psu/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.028     0.199 r  sys_i/psu/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=9632, routed)        1.417     1.616    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/aclk
+    SLICE_X2Y98          FDRE                                         r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/vx_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X2Y98          FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     1.695 f  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/vx_reg_reg[1]/Q
+                         net (fo=15, routed)          0.107     1.802    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/s2_vxn[1]
+    SLICE_X2Y99          LUT2 (Prop_B6LUT_SLICEL_I1_O)
+                                                      0.090     1.892 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[7]_i_59/O
+                         net (fo=1, routed)           0.009     1.901    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[7]_i_59_n_0
+    SLICE_X2Y99          CARRY8 (Prop_CARRY8_SLICEL_S[1]_O[7])
+                                                      0.234     2.135 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[7]_i_46/O[7]
+                         net (fo=2, routed)           0.260     2.395    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[7]_i_46_n_8
+    SLICE_X3Y100         LUT4 (Prop_C5LUT_SLICEL_I2_O)
+                                                      0.158     2.553 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[7]_i_27/O
+                         net (fo=2, routed)           0.209     2.762    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[7]_i_27_n_0
+    SLICE_X3Y100         LUT5 (Prop_D6LUT_SLICEL_I4_O)
+                                                      0.122     2.884 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[7]_i_35/O
+                         net (fo=1, routed)           0.009     2.893    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[7]_i_35_n_0
+    SLICE_X3Y100         CARRY8 (Prop_CARRY8_SLICEL_S[3]_CO[7])
+                                                      0.154     3.047 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[7]_i_5/CO[7]
+                         net (fo=1, routed)           0.026     3.073    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[7]_i_5_n_0
+    SLICE_X3Y101         CARRY8 (Prop_CARRY8_SLICEL_CI_O[3])
+                                                      0.082     3.155 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_14/O[3]
+                         net (fo=2, routed)           0.413     3.568    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_14_n_12
+    SLICE_X2Y102         CARRY8 (Prop_CARRY8_SLICEL_DI[6]_CO[7])
+                                                      0.055     3.623 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[7]_i_3/CO[7]
+                         net (fo=1, routed)           0.026     3.649    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[7]_i_3_n_0
+    SLICE_X2Y103         CARRY8 (Prop_CARRY8_SLICEL_CI_O[7])
+                                                      0.116     3.765 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_5/O[7]
+                         net (fo=10, routed)          0.443     4.208    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_5_n_8
+    SLICE_X7Y106         LUT2 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.090     4.298 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_66/O
+                         net (fo=1, routed)           0.009     4.307    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_66_n_0
+    SLICE_X7Y106         CARRY8 (Prop_CARRY8_SLICEL_S[0]_CO[7])
+                                                      0.190     4.497 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_11/CO[7]
+                         net (fo=1, routed)           0.026     4.523    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_11_n_0
+    SLICE_X7Y107         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[0])
+                                                      0.052     4.575 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_4/CO[0]
+                         net (fo=82, routed)          0.266     4.842    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/xp1
+    SLICE_X7Y103         LUT4 (Prop_A6LUT_SLICEL_I2_O)
+                                                      0.050     4.892 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_194/O
+                         net (fo=1, routed)           0.009     4.901    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_194_n_0
+    SLICE_X7Y103         CARRY8 (Prop_CARRY8_SLICEL_S[0]_CO[7])
+                                                      0.190     5.091 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_125/CO[7]
+                         net (fo=1, routed)           0.026     5.117    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_125_n_0
+    SLICE_X7Y104         CARRY8 (Prop_CARRY8_SLICEL_CI_O[7])
+                                                      0.116     5.233 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_116/O[7]
+                         net (fo=3, routed)           0.250     5.483    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/xp5[15]
+    SLICE_X6Y104         LUT2 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.099     5.582 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_126/O
+                         net (fo=1, routed)           0.010     5.592    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_126_n_0
+    SLICE_X6Y104         CARRY8 (Prop_CARRY8_SLICEL_S[7]_CO[7])
+                                                      0.115     5.707 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_26/CO[7]
+                         net (fo=1, routed)           0.026     5.733    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_26_n_0
+    SLICE_X6Y105         CARRY8 (Prop_CARRY8_SLICEL_CI_O[6])
+                                                      0.103     5.836 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_25/O[6]
+                         net (fo=2, routed)           0.267     6.102    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_25_n_9
+    SLICE_X6Y108         LUT4 (Prop_D6LUT_SLICEL_I3_O)
+                                                      0.036     6.138 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_202/O
+                         net (fo=1, routed)           0.009     6.147    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_202_n_0
+    SLICE_X6Y108         CARRY8 (Prop_CARRY8_SLICEL_S[3]_CO[7])
+                                                      0.154     6.301 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_149/CO[7]
+                         net (fo=1, routed)           0.026     6.327    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_149_n_0
+    SLICE_X6Y109         CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.116     6.443 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_36/O[5]
+                         net (fo=4, routed)           0.288     6.731    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/xp2[29]
+    SLICE_X6Y110         LUT2 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.051     6.782 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_107/O
+                         net (fo=1, routed)           0.010     6.792    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[15]_i_107_n_0
+    SLICE_X6Y110         CARRY8 (Prop_CARRY8_SLICEL_S[7]_CO[7])
+                                                      0.115     6.907 f  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_23/CO[7]
+                         net (fo=1, routed)           0.026     6.933    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_23_n_0
+    SLICE_X6Y111         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[0])
+                                                      0.052     6.985 f  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_6/CO[0]
+                         net (fo=16, routed)          0.351     7.336    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[15]_i_6_n_7
+    SLICE_X8Y104         LUT5 (Prop_E6LUT_SLICEL_I3_O)
+                                                      0.051     7.387 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[4]_i_2/O
+                         net (fo=1, routed)           0.084     7.471    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[4]_i_2_n_0
+    SLICE_X8Y103         LUT5 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.051     7.522 r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[4]_i_1/O
+                         net (fo=1, routed)           0.049     7.571    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg[4]_i_1_n_0
+    SLICE_X8Y103         FDRE                                         r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      6.666     6.666 r  <hidden>
+    PS8_X0Y0             PS8                          0.000     6.666 r  sys_i/psu/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.135     6.801    sys_i/psu/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.025     6.826 r  sys_i/psu/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=9632, routed)        1.233     8.059    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/aclk
+    SLICE_X8Y103         FDRE                                         r  sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[4]/C
+                         clock pessimism              0.133     8.192    <hidden>
+                         clock uncertainty           -0.139     8.053    <hidden>
+    SLICE_X8Y103         FDRE (Setup_BFF_SLICEL_C_D)
+                                                      0.025     8.078    sys_i/nlos_top/inst/u_nlos_ekf_ttc_core/u_VirtualMirror_EKF_TTC_Engine/x_reg_reg[4]
+  -------------------------------------------------------------------
+                         required time                          8.078    <hidden>
+                         arrival time                          -7.571    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.507    <hidden>
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 sys_i/smc_dma/inst/s00_entry_pipeline/s00_mmu/inst/ar_reg_stall/m_vector_i_reg[1089]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@3.333ns period=6.666ns})
+  Destination:            sys_i/smc_dma/inst/s00_nodes/s00_ar_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_112_125/RAMG/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_pl_0  {rise@0.000ns fall@3.333ns period=6.666ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.208ns  (logic 0.061ns (29.327%)  route 0.147ns (70.673%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.120ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.719ns
+    Source Clock Delay      (SCD):    1.461ns
+    Clock Pessimism Removal (CPR):    0.137ns
+  Clock Net Delay (Source):      1.301ns (routing 0.533ns, distribution 0.768ns)
+  Clock Net Delay (Destination): 1.520ns (routing 0.591ns, distribution 0.929ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+    PS8_X0Y0             PS8                          0.000     0.000 r  sys_i/psu/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.135     0.135    sys_i/psu/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.025     0.160 r  sys_i/psu/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=9632, routed)        1.301     1.461    sys_i/smc_dma/inst/s00_entry_pipeline/s00_mmu/inst/ar_reg_stall/aclk
+    SLICE_X5Y129         FDRE                                         r  sys_i/smc_dma/inst/s00_entry_pipeline/s00_mmu/inst/ar_reg_stall/m_vector_i_reg[1089]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y129         FDRE (Prop_DFF2_SLICEM_C_Q)
+                                                      0.061     1.522 r  sys_i/smc_dma/inst/s00_entry_pipeline/s00_mmu/inst/ar_reg_stall/m_vector_i_reg[1089]/Q
+                         net (fo=1, routed)           0.147     1.669    sys_i/smc_dma/inst/s00_nodes/s00_ar_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_112_125/DIG0
+    SLICE_X4Y128         RAMD32                                       r  sys_i/smc_dma/inst/s00_nodes/s00_ar_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_112_125/RAMG/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+    PS8_X0Y0             PS8                          0.000     0.000 r  sys_i/psu/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.171     0.171    sys_i/psu/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.028     0.199 r  sys_i/psu/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=9632, routed)        1.520     1.719    sys_i/smc_dma/inst/s00_nodes/s00_ar_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_112_125/WCLK
+    SLICE_X4Y128         RAMD32                                       r  sys_i/smc_dma/inst/s00_nodes/s00_ar_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_112_125/RAMG/CLK
+                         clock pessimism             -0.137     1.581    <hidden>
+    SLICE_X4Y128         RAMD32 (Hold_G5LUT_SLICEM_CLK_I)
+                                                      0.078     1.659    sys_i/smc_dma/inst/s00_nodes/s00_ar_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_112_125/RAMG
+  -------------------------------------------------------------------
+                         required time                         -1.659    <hidden>
+                         arrival time                           1.669    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.010    <hidden>
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_pl_0
+Waveform(ns):       { 0.000 3.333 }
+Period(ns):         6.666
+Sources:            { sys_i/psu/inst/PS8_i/PLCLK[0] }
+
+Check Type        Corner  Lib Pin          Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     PS8/MAXIGP2ACLK  n/a            3.000         6.666       3.666      PS8_X0Y0  sys_i/psu/inst/PS8_i/MAXIGP2ACLK
+Low Pulse Width   Slow    PS8/MAXIGP2ACLK  n/a            1.500         3.333       1.833      PS8_X0Y0  sys_i/psu/inst/PS8_i/MAXIGP2ACLK
+High Pulse Width  Slow    PS8/MAXIGP2ACLK  n/a            1.500         3.333       1.833      PS8_X0Y0  sys_i/psu/inst/PS8_i/MAXIGP2ACLK
+
+
+
