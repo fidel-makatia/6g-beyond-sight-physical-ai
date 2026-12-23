@@ -1,0 +1,6 @@
+snr_db,metric,baseline_value,proposed_fpga_value
+10.0,NLOS Echo / UL SINR_dB Under +34dB SI (higher better),-1.9757,10.9908
+14.0,NLOS Echo / UL SINR_dB Under +34dB SI (higher better),-1.7515,14.7126
+18.0,NLOS Echo / UL SINR_dB Under +34dB SI (higher better),-1.6911,19.0536
+22.0,NLOS Echo / UL SINR_dB Under +34dB SI (higher better),-1.7519,22.8699
+26.0,NLOS Echo / UL SINR_dB Under +34dB SI (higher better),-1.9262,26.7175

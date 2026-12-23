@@ -94,3 +94,25 @@ Evaluated across **5 distinct OpenUSD / Sionna RT warehouse geometries** (`L_jun
 ├── docs/video/                            # 60s 1080p MP4 showcase & inline animated GIF
 └── tests/verify_beyond_sight_end_to_end.py# Independent passivity, 3D pattern, raycast occlusion & 100-frame CRC audit
 ```
+
+---
+
+<!-- NVIDIA_AERIAL_VALIDATION_START -->
+## Official NVIDIA Aerial Ecosystem Validation (`gpu3gppchan` · `aerial-lls` · `aerial-sls`)
+
+In addition to site-specific **NVIDIA Sionna RT** ray tracing and live **Real Digital `AUP-ZU3` (`XCZU3EG`)** FPGA silicon verification, this repository is validated end-to-end against NVIDIA's official **Aerial CUDA-Accelerated RAN** Python simulation suite on **`NVIDIA GeForce RTX 4070 Laptop GPU` (`PyTorch 2.16.0+cu135`)**:
+
+![Official NVIDIA Aerial Ecosystem Validation](docs/figures/nvidia_aerial_ecosystem_validation.png)
+
+| NVIDIA Aerial Library | Validation Scope (`12.00 GHz`, `22 km/h`) | Baseline Result | Proposed Hardware-Aware Result | Verified Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **[`gpu3gppchan` (`v0.1.7`)](https://github.com/NVIDIA/aerial-cuda-accelerated-ran)** | Standardized 3GPP TR 38.901 `CDL-C` (`100 ns`, $f_d = 244.6\text{ Hz}$, $\mu = 3$) @ `22 dB` SNR | `-1.7519` (`Impaired PA Without DPD / Raw ToA`) | **`22.8699`** (`rftwin6g DPD + FPGA NLOS Multipath EKF`) | `NLOS Echo / UL SINR_dB Under +34dB SI (higher better)` |
+| **[`aerial-lls` (`v0.1.0`)](https://docs.nvidia.com/aerial/lls/overview)** | Official `cuPHY` Link-Level `PUSCH` (`7018`) & `PDSCH` (`3001`) + `Q2.13` Fixed-Point Grid Audit on `cuda:0` | `PUSCH` `0 / 32` bit err | **`PDSCH` `0` detect err · `Q2.13` EVM = `0.0027%`** | `100% cuPHY Pass` |
+| **[`aerial-sls` (`v0.1.0`)](https://docs.nvidia.com/aerial/sls/index)** | Multi-Cell (`3` Cells, `24` UEs, `2×4` UPA) Scheduling + `dump_lls()` Bridge | `0.224 Gbps/cell` (`14.3 Mbps` med UE) | **`0.652 Gbps/cell` (`+191.2%`, `56.1 Mbps` med UE)** | `SLS→LLS Bridge (37 allocs)` |
+
+```powershell
+pip install aerial-lls aerial-sls gpu3gppchan --extra-index-url https://download.pytorch.org/whl/cu135
+python aerial_validation/run_nvidia_aerial_benchmark.py
+python tests/test_nvidia_aerial_validation.py
+```
+<!-- NVIDIA_AERIAL_VALIDATION_END -->
